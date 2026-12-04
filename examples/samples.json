@@ -1,0 +1,8 @@
+[
+  {
+    "path": "/inventory",
+    "status": 200,
+    "response": {"items": [{"sku": "SYNTHETIC-001", "quantity": 2}], "next": null, "operatorEmail": "example@example.test"},
+    "headers": {"Authorization": "synthetic-value"}
+  }
+]
